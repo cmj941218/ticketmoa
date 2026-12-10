@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T00:53:56+09:00",
+    "updatedAt": "2026-12-10T18:11:02+09:00",
     "source": "manual",
     "note": "가상 예시 데이터입니다. open/event는 반드시 +09:00(KST) 오프셋을 포함한 ISO 8601 형식으로 작성합니다.",
     "sources": {
       "kbl": {
-        "updatedAt": "2026-12-10T00:53:56+09:00",
+        "updatedAt": "2026-12-10T18:11:02+09:00",
         "count": 76
       }
     }
@@ -1600,7 +1600,7 @@
         "label": "멤버십(블랙) 선예매",
         "at": "2026-12-24T15:00:00+09:00"
       },
-      "event": "2026-12-31T22:00:00+09:00",
+      "event": "2026-12-31T21:30:00+09:00",
       "home": {
         "name": "정관장",
         "logo": "https://www.kbl.or.kr/assets/img/ico/logo/ic-kgc.svg"
